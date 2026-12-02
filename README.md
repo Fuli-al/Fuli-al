@@ -20,6 +20,7 @@ HSR: Jing Yuan | Luocha | March 7th/Evernight | Phainon | Mydei | Aglaea | Jiaoq
 GI: Dottore | Furina | Neuvillette | Navia | Baizhu | Pantalone | Nahida | Vodyanitsa | Valeriy 
 
 ZZZ: Lighter | Burnice | Wise | Hugo | Rina | Caesar | Jane Doe
+
 HNK:  Padparadscha | Rutile | phosphophyllite |
 
 -- -- -- --
