@@ -9,17 +9,17 @@ games: Hi3D | HSR | GI | ARKEndfield | ENA:dream BBQ | R1999
 -- -- -- --
 characters♥︎
 
-JJBA: All JoJo's up to part 7☆ |  Gyro Zeppeli | Lucy Steel | Rohan Kishibe | Trish Una | Diego Brando[SM] | Dio Brando | Caesar Zeppeli | Hot Pants
+JJBA: All JoJo's up to part 7☆ |  Gyro Zeppeli | Lucy Steel | Rohan Kishibe | Diego Brando[SM] | Caesar Zeppeli | 
 
 JJK: Shoko Ieiri | Yuta Okkotsu | Megumi Fushiguro | Itadori Yuji | Gojo Satoru  | Riko Amanai |
 
 Hi3D: Durandal | Fu Hua | Kallen Kaslana | Otto Apocalypse | Senti | Su | Kiana Kaslana | Kalpas | Sakura[PE] |
 
-HSR: Jing Yuan | Luocha | March 7th/Evernight | Phainon | Mydei | Aglaea | Jiaoqiu | Anaxagoras | The Herta | Mr. Reca | Lygus/Zandar | Castorice
+HSR: Jing Yuan | Luocha | March 7th/Evernight | Phainon | Mydei | Aglaea | Jiaoqiu | Anaxagoras | The Herta | Mr. Reca | Lygus/Zandar |
 
-GI: Dottore | Furina | Neuvillette | Navia | Baizhu | Pantalone | Nahida | Vodyanitsa | Valeriy 
+GI: Dottore | Furina | Neuvillette | Navia | Baizhu | Nahida | Valeriy |
 
-ZZZ: Lighter | Burnice | Wise | Hugo | Rina | Caesar | Jane Doe
+ZZZ: Lighter | Burnice | Wise | Hugo | Rina | Caesar | Jane Doe |
 
 HNK:  Padparadscha | Rutile | phosphophyllite |
 
@@ -28,7 +28,6 @@ ships♡
 
 i don't really ship much so there's only the ones i really love,
 tho idm other ships as long as they're not problematic or weird.
-- Hot Pants x Diego
 - Phainon x Mydei
 - Kalpas x P.E Sakura
 - Kiana x Mei
