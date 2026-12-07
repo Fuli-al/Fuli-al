@@ -5,28 +5,28 @@ favorites♥︎
 
 anime/other:  JJBA | JJK | HNK | Studio Ghibli | WHA
 
-games: Hi3D | HSR | GI | ARKEndfield | ENA:dream BBQ | R1999
+games: Hi3D | HSR | GI | ARKEndfield | ENA:dream BBQ | R1999 | Morimens
 -- -- -- --
 characters♥︎
 
-JJBA: All JoJo's up to part 7☆ |  Gyro Zeppeli | Lucy Steel | Rohan Kishibe | Diego Brando[SM] | Caesar Zeppeli | 
+JJBA: All JoJo's up to part 7☆ |  Gyro | Lucy Steel | Rohan | Diego[SM] | Caesar | 
 
-JJK: Shoko Ieiri | Yuta Okkotsu | Megumi Fushiguro | Itadori Yuji | Gojo Satoru  | Riko Amanai |
+JJK: Shoko | Yuta | Megumi | Itadori | Gojo  | Riko Amanai |
 
-Hi3D: Durandal | Fu Hua | Kallen Kaslana | Otto Apocalypse | Senti | Su | Kiana Kaslana | Kalpas | Sakura[PE] |
+Hi3D: Durandal | Fu Hua | Kallen | Otto | Senti | Su | Kiana | Kalpas | Sakura[PE] |
 
-HSR: Jing Yuan | Luocha | March 7th/Evernight | Phainon | Mydei | Aglaea | Jiaoqiu | Anaxagoras | The Herta | Mr. Reca | Lygus/Zandar |
+HSR: Jing Yuan | Luocha | March 7th/Evernight | Phainon | Mydei | Jiaoqiu | Anaxagoras | The Herta | Mr. Reca | Lygus/Zandar |
 
 GI: Dottore | Furina | Neuvillette | Navia | Baizhu | Nahida | Valeriy |
 
-ZZZ: Lighter | Burnice | Wise | Hugo | Rina | Caesar | Jane Doe |
+ZZZ: Lighter | Burnice | Mc’s | Hugo | Caesar | Jane Doe |
 
 HNK:  Padparadscha | Rutile | phosphophyllite |
 
 -- -- -- --
 ships♡
 
-i don't really ship much so there's only the ones i really love,
+i don't really ship much so there's only the ones i really like,
 tho idm other ships as long as they're not problematic or weird.
 - Phainon x Mydei
 - Kalpas x P.E Sakura
